@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://YoheiUmeda.github.io/yahoo-api-learning-public/sitemap.xml

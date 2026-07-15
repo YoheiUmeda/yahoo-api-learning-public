@@ -1,0 +1,20 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment / secrets (should never exist in this repo, but ignore defensively)
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
